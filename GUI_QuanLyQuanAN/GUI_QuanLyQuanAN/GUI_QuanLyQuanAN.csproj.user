@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="frmbanan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmbep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmchamcong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmkho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmlichsu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmmenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmmian.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmnhanvin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmorder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmthongkedoanhthu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Quenmk.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="wellcom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

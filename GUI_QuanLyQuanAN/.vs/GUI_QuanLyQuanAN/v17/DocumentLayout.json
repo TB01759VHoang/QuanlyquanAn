@@ -1,0 +1,246 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|D:\\Visual Studio\\GUI_QuanLyQuanAN\\gui_quanlyquanan\\frmbanan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\frmbanan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|d:\\visual studio\\gui_quanlyquanan\\gui_quanlyquanan\\frmbep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\frmbep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|d:\\visual studio\\gui_quanlyquanan\\gui_quanlyquanan\\frmchamcong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\frmchamcong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|D:\\Visual Studio\\GUI_QuanLyQuanAN\\gui_quanlyquanan\\frmkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\frmkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|D:\\Visual Studio\\GUI_QuanLyQuanAN\\gui_quanlyquanan\\frmlichsu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\frmlichsu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|d:\\visual studio\\gui_quanlyquanan\\gui_quanlyquanan\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|d:\\visual studio\\gui_quanlyquanan\\gui_quanlyquanan\\quenmk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\quenmk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|d:\\visual studio\\gui_quanlyquanan\\gui_quanlyquanan\\wellcom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\wellcom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|d:\\visual studio\\gui_quanlyquanan\\gui_quanlyquanan\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|d:\\visual studio\\gui_quanlyquanan\\gui_quanlyquanan\\frmthongkedoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\frmthongkedoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|D:\\Visual Studio\\GUI_QuanLyQuanAN\\gui_quanlyquanan\\frmorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\frmorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|D:\\Visual Studio\\GUI_QuanLyQuanAN\\gui_quanlyquanan\\frmnhanvin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\frmnhanvin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|D:\\Visual Studio\\GUI_QuanLyQuanAN\\gui_quanlyquanan\\frmmian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\frmmian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|d:\\visual studio\\gui_quanlyquanan\\gui_quanlyquanan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E97736-6D9B-4D5B-A8E2-7B6090B1BDDA}|GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj|solutionrelative:gui_quanlyquanan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\Program.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\Program.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\Program.cs",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:34:29.971Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmbep.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmbep.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\frmbep.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmbep.cs [Design]",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\frmbep.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T04:53:45.538Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmchamcong.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmchamcong.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\frmchamcong.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmchamcong.cs [Design]",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\frmchamcong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T04:53:43.208Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmmenu.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmmenu.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\frmmenu.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmmenu.cs [Design]",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\frmmenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T04:48:50.49Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Quenmk.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\Quenmk.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\Quenmk.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\Quenmk.cs [Design]",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\Quenmk.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T04:48:44.02Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "wellcom.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\wellcom.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\wellcom.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\wellcom.cs [Design]",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\wellcom.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T04:48:42.352Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\Login.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\Login.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\Login.cs [Design]",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T04:48:38.898Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmbanan.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmbanan.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\frmbanan.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmbanan.cs [Design]",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\frmbanan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T15:18:48.816Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmthongkedoanhthu.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmthongkedoanhthu.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\frmthongkedoanhthu.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmthongkedoanhthu.cs [Design]",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\frmthongkedoanhthu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T04:46:17.737Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmlichsu.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmlichsu.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\frmlichsu.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmlichsu.cs [Design]",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\frmlichsu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T15:47:13.693Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmkho.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmkho.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\frmkho.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmkho.cs [Design]",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\frmkho.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:58:04.665Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmorder.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmorder.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\frmorder.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmorder.cs [Design]",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\frmorder.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T15:44:23.652Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmnhanvin.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmnhanvin.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\frmnhanvin.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmnhanvin.cs [Design]",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\frmnhanvin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T10:42:26.171Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmmian.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmmian.cs",
+              "RelativeDocumentMoniker": "GUI_QuanLyQuanAN\\frmmian.cs",
+              "ToolTip": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\frmmian.cs [Design]",
+              "RelativeToolTip": "GUI_QuanLyQuanAN\\frmmian.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T08:14:55.319Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
