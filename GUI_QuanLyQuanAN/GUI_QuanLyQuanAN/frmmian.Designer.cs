@@ -30,6 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmmian));
             cuiPanel1 = new CuoreUI.Controls.cuiPanel();
+            btndoimk = new CuoreUI.Controls.cuiButton();
             btndangxuat = new CuoreUI.Controls.cuiButton();
             btnbep = new CuoreUI.Controls.cuiButton();
             btnthongke = new CuoreUI.Controls.cuiButton();
@@ -60,6 +61,7 @@
             // 
             // cuiPanel1
             // 
+            cuiPanel1.Controls.Add(btndoimk);
             cuiPanel1.Controls.Add(btndangxuat);
             cuiPanel1.Controls.Add(btnbep);
             cuiPanel1.Controls.Add(btnthongke);
@@ -79,6 +81,45 @@
             cuiPanel1.Size = new Size(252, 786);
             cuiPanel1.TabIndex = 0;
             // 
+            // btndoimk
+            // 
+            btndoimk.BackColor = Color.SteelBlue;
+            btndoimk.CheckButton = false;
+            btndoimk.Checked = false;
+            btndoimk.CheckedBackground = Color.FromArgb(255, 106, 0);
+            btndoimk.CheckedForeColor = Color.White;
+            btndoimk.CheckedImageTint = Color.White;
+            btndoimk.CheckedOutline = Color.FromArgb(255, 106, 0);
+            btndoimk.Content = "Đổi mật khẩu";
+            btndoimk.DialogResult = DialogResult.None;
+            btndoimk.Font = new Font("Calibri", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btndoimk.ForeColor = Color.White;
+            btndoimk.HoverBackground = Color.Teal;
+            btndoimk.HoverForeColor = Color.White;
+            btndoimk.HoverImageTint = Color.White;
+            btndoimk.HoverOutline = Color.FromArgb(32, 128, 128, 128);
+            btndoimk.Image = (Image)resources.GetObject("btndoimk.Image");
+            btndoimk.ImageAutoCenter = true;
+            btndoimk.ImageExpand = new Point(0, 0);
+            btndoimk.ImageOffset = new Point(0, 0);
+            btndoimk.Location = new Point(5, 685);
+            btndoimk.Name = "btndoimk";
+            btndoimk.NormalBackground = Color.SteelBlue;
+            btndoimk.NormalForeColor = Color.White;
+            btndoimk.NormalImageTint = Color.White;
+            btndoimk.NormalOutline = Color.FromArgb(64, 128, 128, 128);
+            btndoimk.OutlineThickness = 1F;
+            btndoimk.PressedBackground = Color.WhiteSmoke;
+            btndoimk.PressedForeColor = Color.FromArgb(32, 32, 32);
+            btndoimk.PressedImageTint = Color.White;
+            btndoimk.PressedOutline = Color.FromArgb(64, 128, 128, 128);
+            btndoimk.Rounding = new Padding(8);
+            btndoimk.Size = new Size(244, 45);
+            btndoimk.TabIndex = 11;
+            btndoimk.TextAlignment = StringAlignment.Center;
+            btndoimk.TextOffset = new Point(0, 0);
+            btndoimk.Click += btndoimk_Click;
+            // 
             // btndangxuat
             // 
             btndangxuat.BackColor = Color.SteelBlue;
@@ -92,7 +133,7 @@
             btndangxuat.DialogResult = DialogResult.None;
             btndangxuat.Font = new Font("Calibri", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btndangxuat.ForeColor = Color.White;
-            btndangxuat.HoverBackground = Color.Lime;
+            btndangxuat.HoverBackground = Color.Teal;
             btndangxuat.HoverForeColor = Color.White;
             btndangxuat.HoverImageTint = Color.White;
             btndangxuat.HoverOutline = Color.FromArgb(32, 128, 128, 128);
@@ -100,7 +141,7 @@
             btndangxuat.ImageAutoCenter = true;
             btndangxuat.ImageExpand = new Point(0, 0);
             btndangxuat.ImageOffset = new Point(0, 0);
-            btndangxuat.Location = new Point(3, 685);
+            btndangxuat.Location = new Point(0, 736);
             btndangxuat.Name = "btndangxuat";
             btndangxuat.NormalBackground = Color.SteelBlue;
             btndangxuat.NormalForeColor = Color.White;
@@ -116,6 +157,7 @@
             btndangxuat.TabIndex = 10;
             btndangxuat.TextAlignment = StringAlignment.Center;
             btndangxuat.TextOffset = new Point(0, 0);
+            btndangxuat.Click += btndangxuat_Click;
             // 
             // btnbep
             // 
@@ -585,5 +627,6 @@
         private PictureBox thoatchuongtrinh;
         private CuoreUI.Controls.cuiButton btndangxuat;
         private PictureBox pictureBox2;
+        private CuoreUI.Controls.cuiButton btndoimk;
     }
 }

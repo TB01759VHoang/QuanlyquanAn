@@ -15,7 +15,10 @@ namespace GUI_QuanLyQuanAN
         public frmmian()
         {
             InitializeComponent();
+
         }
+
+
 
         private Form currentFormChild;
 
@@ -91,7 +94,7 @@ namespace GUI_QuanLyQuanAN
         private void vetrangchu_Click(object sender, EventArgs e)
         {
             CloseChildForm();
-
+            labtenfrm.Text = "Trang chủ";
         }
 
         private void btnlichsu_Click(object sender, EventArgs e)
@@ -121,6 +124,17 @@ namespace GUI_QuanLyQuanAN
         {
             openChildForm(new frmkho());
             labtenfrm.Text = "Kho";
+        }
+
+        private void btndangxuat_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btndoimk_Click(object sender, EventArgs e)
+        {
+            openChildForm(new Quenmk());
+            labtenfrm.Text = "Đổi mật khẩu";
         }
     }
 }

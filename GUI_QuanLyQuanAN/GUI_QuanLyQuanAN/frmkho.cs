@@ -26,5 +26,11 @@ namespace GUI_QuanLyQuanAN
         {
 
         }
+
+        private void btnlíchsunhap_Click(object sender, EventArgs e)
+        {
+            frmlíchunhap frmlíchunhap = new frmlíchunhap();
+            frmlíchunhap.ShowDialog();
+        }
     }
 }

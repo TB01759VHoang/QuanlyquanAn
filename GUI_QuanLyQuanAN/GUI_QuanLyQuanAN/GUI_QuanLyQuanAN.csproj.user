@@ -16,6 +16,9 @@
     <Compile Update="frmlichsu.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="frmlichsunhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="frmmenu.cs">
       <SubType>Form</SubType>
     </Compile>

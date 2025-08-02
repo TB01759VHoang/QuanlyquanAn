@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "VeqVAx2v+e8=",
+  "dgSpecHash": "J/X2N3PHCK0=",
   "success": true,
-  "projectFilePath": "D:\\Visual Studio\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj",
+  "projectFilePath": "D:\\Visual Studio\\GUI_QuanLyQuanAN - Copy\\GUI_QuanLyQuanAN\\GUI_QuanLyQuanAN.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Mank\\.nuget\\packages\\cuoreui.winforms\\2025.7.18\\cuoreui.winforms.2025.7.18.nupkg.sha512",
     "C:\\Users\\Mank\\.nuget\\packages\\guna.ui2.winforms\\2.0.4.6\\guna.ui2.winforms.2.0.4.6.nupkg.sha512",
